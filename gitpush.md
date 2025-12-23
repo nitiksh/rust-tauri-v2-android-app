@@ -38,7 +38,7 @@ If not, install Git first.
 4. **Commit your project**
 
    ```bash
-   git commit -m "Second commit - typemaster-desktop"
+   git commit -m "Second commit - rust-tauri-v2-android-app"
    ```
 
 5. **Add your GitHub remote**
